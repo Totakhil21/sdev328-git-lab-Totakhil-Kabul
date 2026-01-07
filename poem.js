@@ -43,6 +43,14 @@ const poem = `
     Who brave the night and make it work.
     We'll meet again at dawn's first ray,
     With coffee brewed and bugs to slay.
+
+    The build was green just yesterday
+    Today it fails in every way.
+    We change one thing, ten others break,
+    And question every choice we make.
+    Yet still we code, through thick and thin,
+    For in this chaos, we begin.
+
 `;
 
 console.log(poem);
